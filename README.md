@@ -7,7 +7,7 @@
 
 ```yml
       - name: Upgrade dependencies
-        uses: p6m7g8-actions/uv-upgrade@main
+        uses: p6m7g8-actions/p6-uv-upgrade@main
         with:
           gh_token: ${{ secrets.P6_A_GH_TOKEN }}
 ```
