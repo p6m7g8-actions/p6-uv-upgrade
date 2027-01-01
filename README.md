@@ -1,6 +1,6 @@
-# p6m7g8-actions/uv-upgrade
+# p6m7g8-actions/p6-uv-upgrade
 
-- [p6m7g8-actions/uv-upgrade](#p6m7g8-actionsuv-upgrade)
+- [p6m7g8-actions/p6-uv-upgrade](#p6m7g8-actionsp6-uv-upgrade)
   - [Usage](#usage)
 
 ## Usage

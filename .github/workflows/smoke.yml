@@ -10,7 +10,7 @@ jobs:
       - name: Checkout
         uses: p6m7g8-actions/gh-repo-checkout@main
 
-      - name: Run uv-upgrade action
+      - name: Run p6-uv-upgrade action
         uses: ./
         with:
           gh_token: ${{ github.token }}
